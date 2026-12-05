@@ -1,0 +1,14 @@
+- name: variables
+  hosts: local
+  vars:
+  name: i am playlevel variables
+  vars_files:
+  - vars_files.yaml
+
+  tasks:
+  - name: printing the variables
+    vars:
+      name: i am from task level 
+    ansible.builtin.debug:
+      msg: "{{ name }}"
+     
