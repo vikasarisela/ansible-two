@@ -1,5 +1,6 @@
 - name: conditions
   hosts: local
+  connection: local
   become: yes
   gather_facts: yes
   vars:
