@@ -7,8 +7,8 @@
 
   tasks:
   - name: printing the variables
-    vars:
-      name: i am from task level 
+    # vars:
+    #   name: i am from task level 
     ansible.builtin.debug:
       msg: "{{ name }}"
      
