@@ -6,4 +6,4 @@
   - name: printing conditions
     ansible.builtin.debug:
       msg: "print entered number > 10"
-    when: 25 > num
+    when: 4 > num
