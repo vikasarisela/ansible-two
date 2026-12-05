@@ -1,0 +1,12 @@
+- name: loops
+  hosts: local
+  # vars:
+  #  course: devops, docker, helm
+  tasks:
+  - name: iteration
+    ansible.builtin.debug:
+      msg: {{ item }}
+    loop:
+    - devops
+    - docker
+    - helm
