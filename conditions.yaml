@@ -9,7 +9,7 @@
   - name: printing conditions
     ansible.builtin.debug:
       msg: "print entered number > 10"
-    when: 4 > num
+    when: 25 > num
   
   - name: Display hostname
     ansible.builtin.debug:
