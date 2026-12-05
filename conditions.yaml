@@ -1,5 +1,6 @@
 - name: conditions
   hosts: local
+  gather_facts: true
   vars:
    num: 10    
   tasks:
