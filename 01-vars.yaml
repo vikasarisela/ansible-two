@@ -5,14 +5,14 @@
   #  name: i am playlevel variables
   # vars_files:
   # - vars_files.yaml
-  vars_prompt:
-     name: username
-     prompt: what is the username ?
-     private: false
+  # vars_prompt:
+  #    name: username
+  #    prompt: what is the username ?
+  #    private: false
   tasks:
   - name: printing the variables
     # vars:
     #   name: i am from task level 
     ansible.builtin.debug:
-      msg: "{{ username }}  {{ name }}"
+      msg: " {{ name }}"
      
