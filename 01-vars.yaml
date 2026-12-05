@@ -1,7 +1,7 @@
 - name: variables
   hosts: local
-  vars:
-   name: i am playlevel variables
+  # vars:
+  #  name: i am playlevel variables
   vars_files:
   - vars_files.yaml
 
