@@ -1,0 +1,9 @@
+- name: conditions
+  hosts: local
+  vars:
+   num: 10    
+  tasks:
+  - name: printing conditions
+    ansible.builtin.debug:
+      msg: "print entered number > 10"
+      when: 25 > num
