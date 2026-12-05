@@ -1,5 +1,6 @@
 - name: loops
   hosts: local
+  become: yes
   # vars:
   #  course: devops, docker, helm
   tasks:
