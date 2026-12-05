@@ -1,5 +1,6 @@
 - name: variables
   hosts: local
+  connection: local
   # vars:
   #  name: i am playlevel variables
   # vars_files:
@@ -13,5 +14,5 @@
     # vars:
     #   name: i am from task level 
     ansible.builtin.debug:
-      msg: "{{ username }}"
+      msg: "{{ username }}  {{ name }}"
      
