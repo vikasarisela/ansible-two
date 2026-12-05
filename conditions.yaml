@@ -1,5 +1,6 @@
 - name: conditions
   hosts: local
+  become: yes
   gather_facts: yes
   vars:
    num: 10    
