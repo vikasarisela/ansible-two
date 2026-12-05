@@ -5,7 +5,7 @@
   tasks:
   - name: iteration
     ansible.builtin.debug:
-      msg: {{ item }}
+      msg: "{{ item }}"
     loop:
     - devops
     - docker
