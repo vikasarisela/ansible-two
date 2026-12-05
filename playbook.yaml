@@ -5,11 +5,11 @@
   tasks:
   - name: nginx installation
     ansible.builtin.dnf:
-        - name: nginx
-          state: present
+        name: nginx
+        state: present
     
   - name: start the service
     ansible.builtin.service:
-        - name: nginx
-          state: started
-          enabled: true
+        name: nginx
+        state: started
+        enabled: true
