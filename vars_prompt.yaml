@@ -1,5 +1,6 @@
 - name: variables
   hosts: local
+  connection: local
   vars:
   name: username
   prompt: what is the username ?
