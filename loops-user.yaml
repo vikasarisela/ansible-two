@@ -1,6 +1,7 @@
 - name: loops
   hosts: local
   connection: local
+  become: yes
   tasks:
   - name: loop
     ansible.builtin.user:
