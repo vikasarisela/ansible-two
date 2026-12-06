@@ -8,11 +8,15 @@
     block:
       - name: Get hostname
         ansible.builtin.command: hostname
-
-      - name: Start nginx
-        ansible.builtin.service:
-          name: nginx
-          state: started
+        register: output
+      
+      - name: Display hostname
+        ansible.builtin.debug:
+             var: output.stdout
+      # - name: Start nginx
+      #   ansible.builtin.service:
+      #     name: nginx
+      #     state: started
 
     rescue:
       - name: Handle failure
