@@ -24,4 +24,4 @@
     
     - name: print student_yaml
       ansible.builtin.debug:
-      msg: "{{ student_yaml }}"
+        msg: "{{ student_yaml }}"
