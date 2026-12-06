@@ -5,4 +5,4 @@
   tasks:
   - name: Check date
     ansible.builtin.command: date
-    changed_when: false
+    changed_when: true
