@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars_prompt:
-  name: username
-  prompt: what is the username ?
-  private: no
+  - name: username
+    prompt: what is the username ?
+    private: false
 
   tasks:
   - name: task level variables
