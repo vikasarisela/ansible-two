@@ -6,7 +6,7 @@
   - name: Error handling example
 
     block:
-      - name: Install nginx
+      - name: Get hostname
         ansible.builtin.command: hostname
 
       - name: Start nginx
