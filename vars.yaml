@@ -1,11 +1,11 @@
 - name: variables
   hosts: local
   vars:
-  name: play level variable
+   name: play level variable
 
   tasks:
   - name: task level variables
     vars:
-     name: task level bariable
+      name: task level bariable
     ansible.built.debug:
       msg: "{{ name }}"
