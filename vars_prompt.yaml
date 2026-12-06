@@ -1,0 +1,13 @@
+- name: variables
+  hosts: local
+  vars:
+  name: username
+  prompt: what is the username ?
+  private: no
+
+  tasks:
+  - name: task level variables
+    vars:
+     name: task level bariable
+    ansible.built.debug:
+      msg: "{{ username }}"
