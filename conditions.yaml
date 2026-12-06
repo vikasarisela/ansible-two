@@ -1,0 +1,11 @@
+- name: conditions
+  hosts: local
+  connection: local
+  vars:
+    num: 10 
+  
+  tasks:
+  - name: task level variables
+    ansible.builtin.debug:
+      msg: "{{ true }}"
+    when: num <  45
