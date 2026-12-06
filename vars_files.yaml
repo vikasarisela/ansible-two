@@ -1,0 +1,10 @@
+- name: variables
+  hosts: local
+  connection: local
+  vars_files:
+  - variables.yaml
+
+  tasks:
+  - name: task level variables
+    ansible.builtin.debug:
+      msg: "{{ name }}"
