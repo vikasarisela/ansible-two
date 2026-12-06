@@ -18,10 +18,11 @@
       value: dev
     
     tasks:
-    - name: read yaml and take it into variable
+
+    - name: setfact
       ansible.builtin.set_fact:
         student_yaml: "{{ lookup('file', 'student.yaml') | from_yaml }}"
-    
-    - name: print student_yaml
+
+    - name: Print all students
       ansible.builtin.debug:
-        msg: "{{ student_yaml }}"
+          var: student_yaml
