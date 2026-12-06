@@ -1,14 +1,12 @@
 - name: loops
   hosts: local
   connection: local
-  
-  fruits:
-  - Apple
-  - Orange
-  - Strawberry
-   
   tasks:
   - name: loop
     ansible.builtin.debug:
       msg: "{{ item }}"
-    loop: fruits
+    loop:
+    - Apple
+    - Orange
+    - Strawberry
+   
