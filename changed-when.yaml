@@ -6,3 +6,15 @@
   - name: Check date
     ansible.builtin.command: date
     changed_when: true
+
+   # changed_when is an Ansible condition used to control whether a task should report its status as changed or ok.
+    # Because Ansible cannot automatically determine whether an arbitrary command changed the system. It generally assumes a command task may have made a change.
+
+
+#  Module	Change detection
+# copy	Automatically detects file changes
+# file	Automatically detects file changes
+# dnf	Automatically detects package changes
+# service	Understands service state
+# command	Usually needs manual change handling
+# shell	Usually needs manual change handling

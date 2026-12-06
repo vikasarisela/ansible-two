@@ -1,0 +1,19 @@
+tasks:
+  - name: Create user and set up environment
+    block:
+      - name: 1. Create the user
+        ansible.builtin.user:
+          name: vikas
+          state: present
+
+      - name: 2. Copy critical config (suppose this fails)
+        ansible.builtin.copy:
+          src: /missing/file.conf
+          dest: /home/vikas/app.conf
+
+    rescue:
+      - name: Rollback - remove the incomplete user account
+        ansible.builtin.user:
+          name: vikas
+          state: absent
+          remove: true

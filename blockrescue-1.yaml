@@ -1,0 +1,34 @@
+- name: Application deployment
+  hosts: all
+
+  tasks:
+    - name: Deploy application
+      block:
+
+        - name: Copy application
+          ansible.builtin.copy:
+            src: app.jar
+            dest: /opt/app/app.jar
+
+        - name: Start application
+          ansible.builtin.service:
+            name: myapp
+            state: restarted
+
+      rescue:
+
+        - name: Restore previous version
+          ansible.builtin.copy:
+            src: /backup/app.jar
+            dest: /opt/app/app.jar
+
+        - name: Restart old application
+          ansible.builtin.service:
+            name: myapp
+            state: restarted
+
+      always:
+
+        - name: Print deployment completion message
+          ansible.builtin.debug:
+            msg: "Deployment process completed"
