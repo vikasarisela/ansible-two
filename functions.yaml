@@ -10,7 +10,7 @@
 
   - name: Print all students
     ansible.builtin.debug:
-          var: student_yaml
+      var: student_yaml
     
   - name: Print first student name
     ansible.builtin.debug:
