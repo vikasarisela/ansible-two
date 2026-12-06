@@ -1,0 +1,25 @@
+- name: error handling
+  hosts: local
+  connection: local
+  
+  tasks:
+  - name: Error handling example
+
+    block:
+      - name: Install nginx
+        ansible.builtin.command: invalid-command
+
+      - name: Start nginx
+        ansible.builtin.service:
+          name: nginx
+          state: started
+
+    rescue:
+      - name: Handle failure
+        ansible.builtin.debug:
+          msg: "Something went wrong!"
+
+    always:
+      - name: Final message
+        ansible.builtin.debug:
+          msg: "This task always runs after block handling"
