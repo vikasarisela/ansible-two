@@ -15,3 +15,8 @@
   - name: Print first student name
     ansible.builtin.debug:
          msg: "{{ student_yaml[0].name }}"
+
+
+  - name: redirect the output using shell
+    ansible.builtin.shell: ls -ltr > /tmp/output.txt
+    register: redirect_output
