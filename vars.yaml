@@ -7,5 +7,5 @@
   - name: task level variables
     vars:
       name: task level bariable
-    ansible.built.debug:
+    ansible.builtin.debug:
       msg: "{{ name }}"
