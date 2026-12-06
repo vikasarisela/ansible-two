@@ -1,32 +1,17 @@
 - name: functions
   hosts: local
   connection: local
-  vars:
-    technologies: DevOps, Linux, Shell, Ansible # string
-    name: "Sivakumar reddy M"
-    gmail: Info@GMAIL.COM
-    ipaddress: "19222.168.0.1"
-    # dictionary == map
-    tags:
-      Application: payment
-      Environment: dev
-    # List
-    listTags:
-    - key: Application
-      value: payment
-    - key: Environment
-      value: dev
+ 
     
-    tasks:
+  tasks:
+  - name: setfact
+    ansible.builtin.set_fact:
+      student_yaml: "{{ lookup('file', 'student.yaml') | from_yaml }}"
 
-    - name: setfact
-      ansible.builtin.set_fact:
-        student_yaml: "{{ lookup('file', 'student.yaml') | from_yaml }}"
-
-    - name: Print all students
-      ansible.builtin.debug:
+  - name: Print all students
+    ansible.builtin.debug:
           var: student_yaml
     
-    - name: Print first student name
-      ansible.builtin.debug:
+  - name: Print first student name
+    ansible.builtin.debug:
          msg: "{{ student_yaml[0].name }}"
