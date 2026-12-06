@@ -1,0 +1,13 @@
+- name: loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: loop
+    ansible.builtin.user:
+        name: {{ item.name }}
+        state: present
+    loop:
+    - { name: vikas }
+    - { name: ramesh }
+    
+   
