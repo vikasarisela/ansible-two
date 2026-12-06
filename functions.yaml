@@ -26,3 +26,7 @@
     - name: Print all students
       ansible.builtin.debug:
           var: student_yaml
+    
+    - name: Print first student name
+      ansible.builtin.debug:
+         msg: "{{ student_yaml[0].name }}"
